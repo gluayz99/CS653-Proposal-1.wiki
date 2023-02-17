@@ -1,4 +1,4 @@
-## Welcome to the CS653-Proposal-1 wiki!
+## Welcome to the Good healthy and Variety
 ### CS653 Group Assignment #1
 
 #### Group members
